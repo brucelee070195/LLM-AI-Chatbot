@@ -1,7 +1,7 @@
-from openai import OpenAI
 import streamlit as st
-from streamlit_feedback import streamlit_feedback
 import trubrics
+from openai import OpenAI
+from streamlit_feedback import streamlit_feedback
 
 with st.sidebar:
     openai_api_key = st.text_input("OpenAI API Key", key="feedback_api_key", type="password")
