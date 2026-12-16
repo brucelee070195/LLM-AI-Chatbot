@@ -48,3 +48,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run Chatbot.py
 ```
+
+
+Discord
+[Connect with me on Discord](https://discord.com/users/bruce00874_33956)
